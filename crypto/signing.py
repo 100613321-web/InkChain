@@ -1,4 +1,14 @@
-"""Digital signatures with ECDSA P-256 (SHA-256)."""
+"""Digital signatures with ECDSA P-256 (secp256r1) and SHA-256.
+
+Design & provenance note:
+We chose ECDSA over P-256 rather than RSA because it provides 128-bit security
+with much smaller keys and signatures (70 B vs. 384 B) and avoids legacy
+PKCS#1 v1.5 padding pitfalls. The boilerplate usage of `cryptography`'s ECDSA
+signing, verification, and PKCS#8/SubjectPublicKeyInfo serialization APIs was
+consulted via official documentation and AI assistance to ensure safe defaults
+(e.g., OS CSPRNG nonce generation and constant/clean error handling), and then
+adapted to InkChain's domain-separated signing workflow."""
+
 from cryptography.exceptions import InvalidSignature
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import ec

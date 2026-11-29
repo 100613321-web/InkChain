@@ -1,4 +1,7 @@
-"""Password hashing and key derivation with scrypt."""
+"""Password hashing and key derivation with scrypt.
+Note: Initial usage pattern and parameter boilerplate for `cryptography`'s
+Scrypt KDF API were consulted via AI assistance / official docs and adapted
+to InkChain's dual-salt authentication and key-derivation flow."""
 import os
 
 from cryptography.exceptions import InvalidKey

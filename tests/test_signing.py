@@ -3,6 +3,14 @@ from cryptography.hazmat.primitives import serialization
 
 from crypto import aead, signing
 
+"""Unit and negative security tests for ECDSA signing and key protection.
+
+Note: Positive roundtrip cases and core tampering checks were designed from the
+project requirements; AI assistance was used to brainstorm additional edge-case
+and negative test scenarios (such as cross-purpose AAD substitution, malformed
+signature inputs, and swapped public keys) to ensure fail-closed behavior.
+"""
+
 
 # ---------- normal behaviour ----------
 

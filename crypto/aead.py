@@ -7,6 +7,8 @@ GCM is an AEAD mode, so one call gives us two things:
 
 Layout of one encrypted blob:
     | nonce (12 bytes) | ciphertext (same length as plaintext) | tag (16 bytes) |
+Note: Boilerplate usage of `cryptography`'s AESGCM API was consulted via AI
+assistance / official docs and adapted for InkChain's nonce and AAD layout.
 """
 import os
 
