@@ -1,3 +1,7 @@
+"""
+Note: The following pytest fixtures were worked out with the help of AI when asking how one
+could simulate a certain environment for testing while not touching actual data.
+"""
 import pytest
 
 import storage.files as storage
