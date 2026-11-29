@@ -10,6 +10,9 @@ How the keys are organised (this is the part to explain in the defense):
 Two different salts so the stored hash can never be used as the KEK.
 The DEK is random and independent of the password, so a password change
 would only need to re-encrypt the DEK, not every entry.
+
+Note: The idea of using an additional DEK was discussed with AI, when asking
+what options there are to make authorization even safer.
 """
 import base64
 import binascii

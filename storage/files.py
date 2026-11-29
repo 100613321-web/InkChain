@@ -3,6 +3,10 @@
 This layer knows nothing about crypto. It only saves and loads data, and
 turns every file problem into one error type (StorageError) so the layers
 above can handle it cleanly instead of crashing.
+
+Note: The concept of using JSON files with the structure used here was worked out
+in dialogue with AI, where the split into users and entries JSON files was introduced
+by us and then the feasibility and actual possibility to realize it, was checked by AI.
 """
 import json
 import os

@@ -11,6 +11,10 @@ One stored entry looks like this:
 On top of that, users.json keeps a signed "diary head" (entry count + last
 hash). It exists to notice if the newest entries are deleted, which the
 chain alone can't see.
+
+Note: The idea of using a signed diary head was worked out with the use of AI
+where the question was asked how it might be possible to check if entries were
+deleted at the end of the chain, since this is something the chain can't check.
 """
 import base64
 import binascii
